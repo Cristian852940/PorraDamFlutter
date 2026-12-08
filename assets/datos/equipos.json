@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Leones de Arena",
+    "iniciales": "LAR",
+    "color": 4291369034
+  },
+  {
+    "id": 2,
+    "nombre": "Halcones del Sur",
+    "iniciales": "HSU",
+    "color": 4282477708
+  },
+  {
+    "id": 3,
+    "nombre": "Tigres Azules",
+    "iniciales": "TAZ",
+    "color": 4280191205
+  },
+  {
+    "id": 4,
+    "nombre": "Águilas Doradas",
+    "iniciales": "ADO",
+    "color": 4294551589
+  },
+  {
+    "id": 5,
+    "nombre": "Lobos del Valle",
+    "iniciales": "LVA",
+    "color": 4285353025
+  },
+  {
+    "id": 6,
+    "nombre": "Delfines Verdes",
+    "iniciales": "DVE",
+    "color": 4281236786
+  },
+  {
+    "id": 7,
+    "nombre": "Zorros Plateados",
+    "iniciales": "ZPL",
+    "color": 4286091420
+  },
+  {
+    "id": 8,
+    "nombre": "Osos Granate",
+    "iniciales": "OGR",
+    "color": 4287505485
+  }
+]

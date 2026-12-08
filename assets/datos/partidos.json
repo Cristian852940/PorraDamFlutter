@@ -1,0 +1,8 @@
+{
+  "partidos": [
+    { "id": 1, "jornada": 1, "local": "Leones de Arena", "visitante": "Halcones del Sur", "golesLocal": 2, "golesVisitante": 1 },
+    { "id": 2, "jornada": 1, "local": "Tigres Azules", "visitante": "Águilas Doradas", "golesLocal": 3, "golesVisitante": 0 },
+    { "id": 3, "jornada": 1, "local": "Lobos del Valle", "visitante": "Delfines Verdes", "golesLocal": 1, "golesVisitante": 1 },
+    { "id": 4, "jornada": 1, "local": "Zorros Plateados", "visitante": "Osos Granate", "golesLocal": 2, "golesVisitante": 0 }
+  ]
+}
