@@ -1,4 +1,3 @@
-// lib/features/jornada/providers/partidos_provider.dart
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/partidos_local.dart';

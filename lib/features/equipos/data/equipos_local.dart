@@ -1,4 +1,3 @@
-// lib/features/equipos/data/equipos_local.dart
 import 'dart:convert';
 
 import 'package:flutter/services.dart';

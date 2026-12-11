@@ -1,4 +1,3 @@
-// lib/core/tema.dart
 import 'package:flutter/material.dart';
 
 class Tema {

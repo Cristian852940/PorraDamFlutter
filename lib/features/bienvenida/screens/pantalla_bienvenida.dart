@@ -1,4 +1,3 @@
-// lib/features/bienvenida/screens/pantalla_bienvenida.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -6,8 +5,6 @@ import 'package:go_router/go_router.dart';
 import '../../../core/tema.dart';
 import '../providers/alias_provider.dart';
 
-// Imagen de fondo: coloca tu archivo en assets/images/ con este nombre
-// (o cambia la ruta aquí si tu imagen se llama de otra forma).
 const String rutaFondo = 'assets/images/fondo_bienvenida.webp';
 
 class PantallaBienvenida extends ConsumerStatefulWidget {

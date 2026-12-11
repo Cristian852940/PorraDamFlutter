@@ -1,4 +1,3 @@
-// lib/features/jornada/providers/pronosticos_provider.dart
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../models/pronostico.dart';
@@ -8,7 +7,7 @@ class PronosticosNotifier extends Notifier<Map<int, Pronostico>> {
   Map<int, Pronostico> build() => {}; // estado inicial: vacío
 
   void guardar(Pronostico p) {
-    final nuevo = Map<int, Pronostico>.from(state); // mapa nuevo, no se muta
+    final nuevo = Map<int, Pronostico>.from(state);
     nuevo[p.partidoId] = p;
     state = nuevo;
   }

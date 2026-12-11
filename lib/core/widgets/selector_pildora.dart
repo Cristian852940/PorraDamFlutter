@@ -1,9 +1,7 @@
-// lib/core/widgets/selector_pildora.dart
 import 'package:flutter/material.dart';
 
 import '../tema.dart';
 
-// Selector estático tipo "Jornada 1 ▾" (solo visual)
 class SelectorPildora extends StatelessWidget {
   const SelectorPildora({super.key, required this.texto});
 

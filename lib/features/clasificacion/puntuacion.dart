@@ -1,8 +1,6 @@
-// lib/features/clasificacion/puntuacion.dart
 import '../jornada/models/partido.dart';
 import '../jornada/models/pronostico.dart';
 
-// Función pura: recibe datos y devuelve puntos (se puede probar con un test)
 int puntosDe(Pronostico p, Partido r) {
   final gl = r.golesLocal!;
   final gv = r.golesVisitante!;
@@ -13,7 +11,7 @@ int puntosDe(Pronostico p, Partido r) {
 
   int puntos = 0;
   if ((p.local - p.visitante).sign == (gl - gv).sign) {
-    puntos += 2; // 1X2
+    puntos += 2;
   }
   if (p.local == gl) {
     puntos += 2;

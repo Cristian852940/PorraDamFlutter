@@ -84,8 +84,6 @@ class ScaffoldPrincipal extends ConsumerWidget {
                 ),
               ],
             ),
-            // Jornada deja ver la imagen en su cabecera; el resto de
-            // pestañas llevan fondo claro debajo de la barra superior
             body: esJornada
                 ? child
                 : ColoredBox(color: Tema.fondoPagina, child: child),

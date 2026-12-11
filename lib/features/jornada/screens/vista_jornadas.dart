@@ -15,12 +15,10 @@ class VistaJornadas extends StatefulWidget {
 class _VistaJornadasState extends State<VistaJornadas> {
   static const int jornadaActual = 1;
 
-  // El Future se crea UNA vez y se guarda
   late final Future<List<Partido>> _futuro = cargarPartidos();
 
   @override
   Widget build(BuildContext context) {
-    // Sin color propio: el fondo (imagen + velo) lo pone ScaffoldPrincipal
     return Container(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

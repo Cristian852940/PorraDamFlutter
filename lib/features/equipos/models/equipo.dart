@@ -1,4 +1,3 @@
-// lib/features/equipos/models/equipo.dart
 class Equipo {
   const Equipo({
     required this.id,

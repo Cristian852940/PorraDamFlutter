@@ -1,4 +1,3 @@
-// lib/features/equipos/screens/pantalla_equipos.dart
 import 'package:flutter/material.dart';
 
 import '../data/equipos_local.dart';
@@ -12,7 +11,6 @@ class PantallaEquipos extends StatefulWidget {
 }
 
 class _PantallaEquiposState extends State<PantallaEquipos> {
-  // El Future se crea UNA vez y se guarda
   late final Future<List<Equipo>> _futuro = cargarEquipos();
 
   @override

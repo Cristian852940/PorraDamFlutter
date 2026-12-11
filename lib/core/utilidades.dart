@@ -1,4 +1,3 @@
-// lib/core/utilidades.dart
 import 'package:flutter/material.dart';
 
 const List<Color> _paleta = [

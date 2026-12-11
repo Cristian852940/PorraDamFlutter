@@ -1,4 +1,3 @@
-// lib/features/jornada/models/partido.dart
 class Partido {
   const Partido({
     required this.id,
@@ -23,7 +22,7 @@ class Partido {
         jornada: json['jornada'] as int,
         local: json['local'] as String,
         visitante: json['visitante'] as String,
-        golesLocal: json['golesLocal'] as int?, // puede venir null
+        golesLocal: json['golesLocal'] as int?,
         golesVisitante: json['golesVisitante'] as int?,
       );
 }

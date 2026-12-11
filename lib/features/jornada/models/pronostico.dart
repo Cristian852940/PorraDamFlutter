@@ -1,4 +1,3 @@
-// lib/features/jornada/models/pronostico.dart
 class Pronostico {
   const Pronostico({
     required this.partidoId,

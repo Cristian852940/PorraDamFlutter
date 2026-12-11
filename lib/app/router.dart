@@ -19,17 +19,15 @@ final routerProvider = Provider<GoRouter>((ref) {
       final enBienvenida = state.matchedLocation == '/bienvenida';
 
       if (alias.isEmpty && !enBienvenida) {
-        return '/bienvenida'; // sin alias
+        return '/bienvenida';
       }
-      return null; // seguir
+      return null;
     },
     routes: [
-      // Fuera del shell: pantalla completa
       GoRoute(
         path: '/bienvenida',
         builder: (context, state) => const PantallaBienvenida(),
       ),
-      // Un único Scaffold con barra inferior para las cuatro pestañas
       ShellRoute(
         builder: (context, state, child) => ScaffoldPrincipal(child: child),
         routes: [
@@ -51,7 +49,6 @@ final routerProvider = Provider<GoRouter>((ref) {
           ),
         ],
       ),
-      // Opcional (nota extra): equipos, pantalla completa con su Scaffold
       GoRoute(
         path: '/equipos',
         builder: (context, state) => const PantallaEquipos(),
